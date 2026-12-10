@@ -1,0 +1,5 @@
+# Host-side Python dependencies (install into .venv; the ./ct and ./ct-console
+# wrappers and flash-esp.sh run from there). Versions used on the bench:
+pyserial>=3.5        # 3.5
+esptool>=5.3         # 5.3.1
+mpremote>=1.28       # 1.28.0

@@ -1,0 +1,18 @@
+# Python virtual environment (see README: python3 -m venv .venv)
+.venv/
+__pycache__/
+*.pyc
+
+# MicroPython firmware image: download it, do not commit it (see README)
+firmware/*.bin
+
+# locally built tools (install the Debian packages or point UHUBCTL/SUNXI_FEL at them)
+/uhubctl
+/sunxi-tools/
+
+# logs and captures
+*.log
+
+# local secrets / settings
+secrets.sh
+.env
